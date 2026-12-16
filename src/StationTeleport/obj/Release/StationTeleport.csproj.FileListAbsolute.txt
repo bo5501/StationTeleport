@@ -1,0 +1,9 @@
+D:\PY程序\星际物流站传送-MOD\src\StationTeleport\bin\Release\DSPStationTeleport.dll
+D:\PY程序\星际物流站传送-MOD\src\StationTeleport\bin\Release\DSPStationTeleport.pdb
+D:\PY程序\星际物流站传送-MOD\src\StationTeleport\obj\Release\StationTeleport.csproj.AssemblyReference.cache
+D:\PY程序\星际物流站传送-MOD\src\StationTeleport\obj\Release\StationTeleport.GeneratedMSBuildEditorConfig.editorconfig
+D:\PY程序\星际物流站传送-MOD\src\StationTeleport\obj\Release\StationTeleport.AssemblyInfoInputs.cache
+D:\PY程序\星际物流站传送-MOD\src\StationTeleport\obj\Release\StationTeleport.AssemblyInfo.cs
+D:\PY程序\星际物流站传送-MOD\src\StationTeleport\obj\Release\StationTeleport.csproj.CoreCompileInputs.cache
+D:\PY程序\星际物流站传送-MOD\src\StationTeleport\obj\Release\DSPStationTeleport.dll
+D:\PY程序\星际物流站传送-MOD\src\StationTeleport\obj\Release\DSPStationTeleport.pdb
